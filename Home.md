@@ -13,3 +13,14 @@ Now, we can deploy from the local repository through docker.
 
 To be honest, the process of investigating jekyll, ruby, gem, bundle, etc. is wasted.
 I had to just work along with above the how to use the template document.
+
+# How to commit and push to git remote repository
+<br>**what have I struggled with?**<br>
+see 
+ * [ローカルファイルをGithubにアップロードする手順]8https://zenn.dev/toshihide2000/articles/d0c99f96e2706a)
+ * After commit, check the tab of "Action" on the repository page of the git-hub.
+ * Click the "Deploy site"
+
+ * Wait for finishing workflow such as "init" (this is depend on the name which you set; ex. "git commit -m "init""), about 5 min. more.
+ * visit site "https://kamome1201.github.io/" and check your push as intended.
+
