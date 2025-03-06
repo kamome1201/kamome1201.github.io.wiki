@@ -35,5 +35,7 @@ There is no file in new version multi-lungage-folio with polyglot
 
 ![localhost](https://github.com/kamome1201/kamome1201_wiki_support/blob/main/multi-language-al-folio_images/Change_about_reading_time_liquid.png)
 <br>
+This doesn't cause problems so far.
 
- # Done: Commits on Jan 17, 2024
+ # Done: caa821a58b21f60c10c5ba4dd981f9f36e40b2c9 
+Commits on Jan 18, 2024
