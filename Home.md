@@ -11,7 +11,8 @@ see
 Now, we can deploy from the local repository through docker.
  * [multi-language-al-folio](https://github.com/george-gca/multi-language-al-folio/blob/main/INSTALL.md#deployment)
  * web site of the local repository will be shown in virtual such as "http://0.0.0.0:8080/", which is depend on the terminal result.
-
+![localhost](https://github.com/kamome1201/kamome1201_wiki_support/blob/main/multi-language-al-folio_images/where_localhost_address.png)
+<br>
 To be honest, the process of investigating jekyll, ruby, gem, bundle, etc. is wasted.
 I had to just work along with above the how to use the template document.
 
