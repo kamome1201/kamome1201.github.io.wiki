@@ -28,3 +28,12 @@ see
 
 # Upgrade impact form [jekyll-multiple-languages-plugin](https://github.com/kurtsson/jekyll-multiple-languages-plugin) to [jekyll-polyglot](https://github.com/untra/polyglot).
  * Explanation of Upgrade is [here (multi-language-al-folio)](https://github.com/george-gca/multi-language-al-folio/blob/main/UPGRADING.md)
+
+# Lacks of change lines with the [commit history](https://github.com/kenji-fukushima-lab/kenji-fukushima-lab.github.io/commits/main/)
+1. _includes/reading_time.liquid
+There is no file in new version multi-lungage-folio with polyglot
+
+![localhost](https://github.com/kamome1201/kamome1201_wiki_support/blob/main/multi-language-al-folio_images/Change_about_reading_time_liquid.png)
+<br>
+
+ # Done: Commits on Jan 17, 2024
