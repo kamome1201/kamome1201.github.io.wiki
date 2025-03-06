@@ -26,3 +26,5 @@ see
  * Wait for finishing workflow such as "init" (this is depend on the name which you set; ex. "git commit -m "init""), about 5 min. more.
  * visit site "https://kamome1201.github.io/" and check your push as intended.
 
+# Upgrade impact form [jekyll-multiple-languages-plugin](https://github.com/kurtsson/jekyll-multiple-languages-plugin) to [jekyll-polyglot](https://github.com/untra/polyglot).
+ * Explanation of Upgrade is [here (multi-language-al-folio)](https://github.com/george-gca/multi-language-al-folio/blob/main/UPGRADING.md)
