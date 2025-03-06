@@ -11,5 +11,5 @@ see
 Now, we can deploy from the local repository through docker.
  * [multi-language-al-folio](https://github.com/george-gca/multi-language-al-folio/blob/main/INSTALL.md#deployment)
 
-To be honest, the process of investigating ruby, gem, bundle, etc. is wasted.
-I had to just work along with above the document.
+To be honest, the process of investigating jekyll, ruby, gem, bundle, etc. is wasted.
+I had to just work along with above the how to use the template document.
