@@ -47,6 +47,9 @@ below is a checklist for modifying.
 
 1. _bibliography 👍
 2. _config.yml 👍 
+ - /_config.yml
+ - google_analytics cannot change yet
+ - google_site_verification cannot change yet
 3. _data
 4. _includes
 5. _layouts
