@@ -37,5 +37,38 @@ There is no file in new version multi-lungage-folio with polyglot
 <br>
 This doesn't cause problems so far.
 
- # Done: caa821a58b21f60c10c5ba4dd981f9f36e40b2c9 
+ # Done as commit history: caa821a58b21f60c10c5ba4dd981f9f36e40b2c9 
 Commits on Jan 18, 2024
+
+# Reconstruct form original website appearance and files
+I guess following commit history is difficult and troublesome.
+Then, I would like to reconstruct new website form original one's appearance and files.
+below is a checklist for modifying.
+
+1. _bibliography 👍
+2. _config.yml 👍 
+3. _data
+4. _includes
+5. _layouts
+6. _news
+7. _pages
+8. _plugins
+9. _posts
+10. _projects
+11. _sass
+12. _scripts
+13. _site
+14. assets 👍 
+15. bin
+16. CONTRIBUTING.md
+17. CUSTOMIZE.md
+18. docker-compose-slim.yml
+19. docker-compose.yaml
+20. Dockerfile
+21. FAQ.md
+22. Gemfile
+23. Gemfile.lock
+24. INSTALL.md
+25. lighthouse_results
+26. readme_preview
+
