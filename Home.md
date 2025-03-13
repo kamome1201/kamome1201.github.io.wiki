@@ -83,6 +83,8 @@ jekyll-1  | /usr/local/bundle/gems/liquid-4.0.4/lib/liquid/document.rb:23:in 'Li
 10. _projects
  - 新旧どちらもファイル配置構造が似ているが、旧バージョンの内容をコピペするとエラー。<br>
 {% translate_file _projects/1_project.md %}をカットすると通るが、内容がおかしいので別ファイルも修正の必要がある。
+ - _必ずしもprojectsフォルダの中のenフォルダとjpフォルダに振り分ける必要なし。直接_projectsフォルダに入れても良さそう。
+ - しかし旧バージョンを踏襲して振り分けることにする。
 
 11. _sass
 12. _scripts
