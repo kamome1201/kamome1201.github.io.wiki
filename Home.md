@@ -69,15 +69,27 @@ below is a checklist for modifying.
 　　の記述があるが、前述の通り新しいwebにはscriptsフォルダがない
 6. _news 👍 
  - 新しいバージョンでは、言語ごとにannounceファイルが設定されている
-7. _pages
-8. _plugins
-9. _posts
+7. _pages 👍 
+ - /us_en, /jpの中にoutreach.mdを追加するとエラー<br>
+Liquid Exception: Liquid syntax error (line 1): Unknown tag 'translate_file' in _pages/ja/outreach.md
+jekyll-1  | bundler: failed to load command: jekyll (/usr/local/bundle/bin/jekyll)
+jekyll-1  | /usr/local/bundle/gems/liquid-4.0.4/lib/liquid/document.rb:23:in 'Liquid::Document#unknown_tag': Liquid syntax error (line 1): Unknown tag 'translate_file' (Liquid::SyntaxError)
+<br>
+ - ドキュメントを定義しているであろうリキッドファイルにまず”outreach.md”を記述する必要がありそう。
+8. _plugins 👍 
+ - rubyのファイルが３つほど増えている。文字通りプラグインの設定であろう。
+9. (新)_posts 👍 
+ - 新しいバージョンにしかない。Webページのブログタブに反映される内容。Webサイトのおおよそが完成するまではそのままでよいと思う。
 10. _projects
+ - 新旧どちらもファイル配置構造が似ているが、旧バージョンの内容をコピペするとエラー。<br>
+{% translate_file _projects/1_project.md %}をカットすると通るが、内容がおかしいので別ファイルも修正の必要がある。
+
 11. _sass
 12. _scripts
 13. _site
 14. (old)_profiles
  - 新版では_profilesはない。代わりにこの内容は/Users/yusukeasaka/github_work/kamome1201.github.io/_pages/en-us/profiles.mdに記述される。
+ - 記述してみたが変わらない？わからん
 15. assets 👍 
 16. bin
 17. CONTRIBUTING.md
