@@ -50,10 +50,25 @@ below is a checklist for modifying.
  - /_config.yml
  - google_analytics cannot change yet
  - google_site_verification cannot change yet
-3. _data
-4. _includes
-5. _layouts
-6. _news
+3. _data 👍 
+ - _data/socials.ymlの詳細については後で先生に記入していただく
+4. _includes 👍 
+ - _data/scriptsにはanalytics.liquid, misc.liquid mermaid.liquid1ファイルなど１０個のファイルがあるが、新しいバージョンにはscriptsフォルダがない。
+5. _layouts 👍 
+ - _layouts/default.liquidファイルの最後あたり
+    {% include scripts/jquery.liquid %}
+    {% include scripts/bootstrap.liquid %}
+    {% include scripts/masonry.liquid %}
+    {% include scripts/mermaid.liquid %}
+    {% include scripts/misc.liquid %}
+    {% include scripts/badges.liquid %}
+    {% include scripts/mathjax.liquid %}
+    {% include scripts/analytics.liquid %}
+    {% include scripts/progressBar.liquid %}
+    {% include scripts/wechatModal.liquid %}
+　　の記述があるが、前述の通り新しいwebにはscriptsフォルダがない
+6. _news 👍 
+ - 新しいバージョンでは、言語ごとにannounceファイルが設定されている
 7. _pages
 8. _plugins
 9. _posts
