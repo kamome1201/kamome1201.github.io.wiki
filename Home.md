@@ -76,17 +76,19 @@ below is a checklist for modifying.
 11. _sass
 12. _scripts
 13. _site
-14. assets 👍 
-15. bin
-16. CONTRIBUTING.md
-17. CUSTOMIZE.md
-18. docker-compose-slim.yml
-19. docker-compose.yaml
-20. Dockerfile
-21. FAQ.md
-22. Gemfile
-23. Gemfile.lock
-24. INSTALL.md
-25. lighthouse_results
-26. readme_preview
+14. (old)_profiles
+ - 新版では_profilesはない。代わりにこの内容は/Users/yusukeasaka/github_work/kamome1201.github.io/_pages/en-us/profiles.mdに記述される。
+15. assets 👍 
+16. bin
+17. CONTRIBUTING.md
+18. CUSTOMIZE.md
+19. docker-compose-slim.yml
+20. docker-compose.yaml
+21. Dockerfile
+22. FAQ.md
+23. Gemfile
+24. Gemfile.lock
+25. INSTALL.md
+26. lighthouse_results
+27. readme_preview
 
