@@ -45,7 +45,7 @@ I guess following commit history is difficult and troublesome.
 Then, I would like to reconstruct new website form original one's appearance and files.
 below is a checklist for modifying.
 
-1. _bibliography 👍
+1. _bibliography 👍 
 2. _config.yml 👍 
  - /_config.yml
  - google_analytics cannot change yet
