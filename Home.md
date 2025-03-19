@@ -76,6 +76,8 @@ jekyll-1  | bundler: failed to load command: jekyll (/usr/local/bundle/bin/jekyl
 jekyll-1  | /usr/local/bundle/gems/liquid-4.0.4/lib/liquid/document.rb:23:in 'Liquid::Document#unknown_tag': Liquid syntax error (line 1): Unknown tag 'translate_file' (Liquid::SyntaxError)
 <br>
  - ドキュメントを定義しているであろうリキッドファイルにまず”outreach.md”を記述する必要がありそう。
+<br>
+ - 例えばproject.mdファイルのyamlヘッダー部にはdisplay_categories: [research] という記述がある。これは [research, work, fun] と言う /_data/en-us/strings.yml　の記述とリンクしている。
 
 8. _plugins 👍 
  - rubyのファイルが３つほど増えている。文字通りプラグインの設定であろう。
