@@ -89,23 +89,23 @@ jekyll-1  | /usr/local/bundle/gems/liquid-4.0.4/lib/liquid/document.rb:23:in 'Li
  - _必ずしもprojectsフォルダの中のenフォルダとjpフォルダに振り分ける必要なし。直接_projectsフォルダに入れても良さそう。
  - しかし旧バージョンを踏襲して振り分けることにする。
 
-11. _sass
-12. _scripts
-13. _site
+11. _sass　👍 ：Jekyll サイトで使用する CSS のスタイル を管理するためのディレクトリ
+12. _scripts　👍 ：通常はjekyll サイトの開発やデプロイを自動化するためのスクリプト を格納するディレクトリらしい。触らない。
+13. _site　👍 ：デプロイ時に使用するファイル、他の設定ファイルによって自動的に生成されるようなので触らない。
 14. (old)_profiles
  - 新版では_profilesはない。代わりにこの内容は/Users/yusukeasaka/github_work/kamome1201.github.io/_pages/en-us/profiles.mdに記述される。
  - 記述してみたが変わらない？わからん
 15. assets 👍 
 16. bin
 17. CONTRIBUTING.md
-18. CUSTOMIZE.md
-19. docker-compose-slim.yml
-20. docker-compose.yaml
-21. Dockerfile
-22. FAQ.md
-23. Gemfile
-24. Gemfile.lock
-25. INSTALL.md
-26. lighthouse_results
-27. readme_preview
+18. CUSTOMIZE.md　⛳️カスタマイズする際の説明。
+19. docker-compose-slim.yml　👍 ：変更必要なし
+20. docker-compose.yaml　👍 ：変更必要なし
+21. Dockerfile　👍 ：変更必要なし
+22. FAQ.md　👍 ：変更必要なし
+23. Gemfile　👍 ：変更必要なし
+24. Gemfile.lock　👍 ：変更必要なし
+25. INSTALL.md　👍 ：変更必要なし
+26. lighthouse_results　👍 ：変更必要なし
+27. readme_preview　👍 ：変更必要なし
 
