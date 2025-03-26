@@ -109,3 +109,5 @@ jekyll-1  | /usr/local/bundle/gems/liquid-4.0.4/lib/liquid/document.rb:23:in 'Li
 26. lighthouse_results　👍 ：変更必要なし
 27. readme_preview　👍 ：変更必要なし
 
+# Where is the settings about email and RSS-Feed icons
+- _data/socials.yml
