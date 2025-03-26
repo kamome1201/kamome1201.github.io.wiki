@@ -112,5 +112,10 @@ jekyll-1  | /usr/local/bundle/gems/liquid-4.0.4/lib/liquid/document.rb:23:in 'Li
 # Where is the settings about email and RSS-Feed icons
 - _data/socials.yml
 
+# Where is this script about footer?
+![image](https://github.com/user-attachments/assets/6f17a862-c548-4190-be9d-66fc59a85f73)
+- _data/en-us/strings.yml
+- _data/socials.yml
+
 # How to Custom?
 - [custom.md](https://github.com/george-gca/multi-language-al-folio/blob/main/CUSTOMIZE.md)
