@@ -119,3 +119,11 @@ jekyll-1  | /usr/local/bundle/gems/liquid-4.0.4/lib/liquid/document.rb:23:in 'Li
 
 # How to Custom?
 - [custom.md](https://github.com/george-gca/multi-language-al-folio/blob/main/CUSTOMIZE.md)
+
+# トップ画像の画素が粗い？
+- _pages/en_us/aboud.mdかと思ったら違った。_includes/_layouts/about.liquidファイルで'/assets/img/00_tiles.png'と設定している。
+- [ChatGPT先生との相談はここ](https://chatgpt.com/c/67e62812-d3e4-800b-8c56-8e7959e36d5a)
+
+- _config.ymlファイルには画像表示全般に関わる設定があった。結論から言うとこの_config.ymlファイル内imagemagickの設定がオンになっているから画像が荒い。
+- imagemagickはユーザから[問題の指摘](https://github.com/alshedivat/al-folio/issues/537)があり、改善として実装されたよう。公式からは使用が推奨されている。
+- 他にもlazy_loading_imagesという画像表示遅延の設定があり（きっとどこかで定義しているかインクルードしている？）オンになっている。こちらは画像粗さには関係なかった。
