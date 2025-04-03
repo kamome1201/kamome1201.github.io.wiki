@@ -134,4 +134,4 @@ jekyll-1  | /usr/local/bundle/gems/liquid-4.0.4/lib/liquid/document.rb:23:in 'Li
   -> change directory to _pages/en-us or _pages/ja and the top yml part, Front Matter（フロントマター） is make definitions about menubar.
 
 - when we want to add new member profiles.  
-  -> you must change 3 points to make changes such as, _pages/en-us/people_pages/*****.md,  _pages/jp/people_pages/*****.md, assets/img/people/****png
+  -> you must change 3 points to make changes such as, _pages/en-us/people_pages/?????.md,  _pages/jp/people_pages/?????.md, assets/img/people/?????.png
