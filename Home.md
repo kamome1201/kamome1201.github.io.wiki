@@ -128,6 +128,17 @@ jekyll-1  | /usr/local/bundle/gems/liquid-4.0.4/lib/liquid/document.rb:23:in 'Li
 - imagemagickはユーザから[問題の指摘](https://github.com/alshedivat/al-folio/issues/537)があり、改善として実装されたよう。公式からは使用が推奨されている。
 - 他にもlazy_loading_imagesという画像表示遅延の設定があり（きっとどこかで定義しているかインクルードしている？）オンになっている。こちらは画像粗さには関係なかった。
 
+# ローカルで実行する時の備忘録
+- remoteレポジトリからクローンしたlocalレポジトリにおいてテストしたいとき、ターミナルで以下を実行
+```
+$pwd
+/Users/yusukeasaka/github_work/kamome1201.github.io
+Desktop docker を起動
+$docker compose pull
+$docker compose up
+```
+- Ctrl + C で実行を終える
+  
 # Tips for myself, Which file should I revise if it's wrong?
 
 - when the tab is wrong, so fix it, or you want add or reduce tab menu.  
