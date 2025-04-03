@@ -127,3 +127,11 @@ jekyll-1  | /usr/local/bundle/gems/liquid-4.0.4/lib/liquid/document.rb:23:in 'Li
 - _config.ymlファイルには画像表示全般に関わる設定があった。結論から言うとこの_config.ymlファイル内imagemagickの設定がオンになっているから画像が荒い。
 - imagemagickはユーザから[問題の指摘](https://github.com/alshedivat/al-folio/issues/537)があり、改善として実装されたよう。公式からは使用が推奨されている。
 - 他にもlazy_loading_imagesという画像表示遅延の設定があり（きっとどこかで定義しているかインクルードしている？）オンになっている。こちらは画像粗さには関係なかった。
+
+# Tips for myself, Which file should I revise if it's wrong?
+
+- when the tab is wrong, so fix it, or you want add or reduce tab menu.  
+  -> change directory to _pages/en-us or _pages/ja and the top yml part, Front Matter（フロントマター） is make definitions about menubar.
+
+- when we want to add new member profiles.  
+  -> you must change 3 points to make changes such as, _pages/en-us/people_pages/*****.md,  _pages/jp/people_pages/*****.md, assets/img/people/****png
